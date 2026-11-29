@@ -1,6 +1,6 @@
 ---
 name: complementary-plugins
-description: List and install plugins that complement data-visualisation-and-publishing: data-analyst, data-wrangler, document-to-markdown.
+description: List and install plugins that complement data-visualisation-and-publishing: data-utils, document-to-markdown.
 ---
 
 # Complementary plugins
@@ -9,8 +9,7 @@ Plugins that split a job with `data-visualisation-and-publishing` or hand work t
 
 | Plugin | Marketplace | What it adds | Repo |
 |--------|-------------|--------------|------|
-| `data-analyst` | `danielrosehill` | First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend analysis on a dataset in a… | https://github.com/danielrosehill/Claude-Data-Analyst-plugin |
-| `data-wrangler` | `danielrosehill` | Data cleaning, enrichment, restructuring, packaging, and documentation skills for tabular and JSON datasets (no visualisation) | https://github.com/danielrosehill/Claude-Data-Wrangler-plugin |
+| `data-utils` | `danielrosehill` | Data cleaning, enrichment, restructuring, packaging, documentation and first-pass analysis (correlations, PII flagging, anomalies, dictionaries) for tabular and JSON datasets (no visualisation) | https://github.com/danielrosehill/Data-Utils-Plugin |
 | `document-to-markdown` | `danielrosehill` | Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded tables to CSV | https://github.com/danielrosehill/document-to-markdown-plugin |
 
 ## Procedure
@@ -19,8 +18,7 @@ Plugins that split a job with `data-visualisation-and-publishing` or hand work t
 2. For each one the user wants, install it:
    ```bash
    claude plugins marketplace add danielrosehill/Claude-Code-Plugins   # once per machine
-   claude plugins install data-analyst@danielrosehill
-   claude plugins install data-wrangler@danielrosehill
+   claude plugins install data-utils@danielrosehill
    claude plugins install document-to-markdown@danielrosehill
    ```
 3. If the user's setup discovers skills on demand instead of installing plugins (a skills catalogue or
@@ -28,4 +26,4 @@ Plugins that split a job with `data-visualisation-and-publishing` or hand work t
 
 ## How they fit
 
-- document-to-markdown extracts tables from documents, data-wrangler cleans them, data-analyst analyses them, data-visualisation-and-publishing charts the findings.
+- document-to-markdown extracts tables from documents, data-utils cleans and analyses them, data-visualisation-and-publishing charts the findings.

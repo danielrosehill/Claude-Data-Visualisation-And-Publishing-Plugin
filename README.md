@@ -32,8 +32,7 @@ claude plugins install data-visualisation-and-publishing@danielrosehill
 
 ## Complementary plugins
 
-- [`data-analyst`](https://github.com/danielrosehill/Claude-Data-Analyst-plugin): First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend…
-- [`data-wrangler`](https://github.com/danielrosehill/Claude-Data-Wrangler-plugin): Data cleaning, enrichment, restructuring, packaging, and documentation skills for tabular and JSON datasets (no…
+- [`data-utils`](https://github.com/danielrosehill/Data-Utils-Plugin): Data cleaning, enrichment, restructuring, packaging, documentation and first-pass analysis for tabular and JSON datasets (no visualisation).
 - [`document-to-markdown`](https://github.com/danielrosehill/document-to-markdown-plugin): Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded…
 
 ## License
